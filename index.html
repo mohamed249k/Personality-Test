@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اختبارات الشخصية وعلم النفس</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧠</text></svg>">
+</head>
+<body>
+    <!-- Dark Mode Toggle -->
+    <div class="dark-mode-toggle">
+        <button id="darkModeToggle" aria-label="تبديل الوضع الداكن">
+            <i class="fas fa-moon"></i>
+        </button>
+    </div>
+
+    <!-- Header Section -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1><i class="fas fa-brain"></i> منصة اختبارات الشخصية</h1>
+                <p class="subtitle">اكتشف جوانب شخصيتك من خلال 10 اختبارات نفسية متخصصة</p>
+            </div>
+            
+            <div class="header-stats">
+                <div class="stat">
+                    <span class="stat-number">10</span>
+                    <span class="stat-text">اختبارات</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">90+</span>
+                    <span class="stat-text">سؤال</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">100%</span>
+                    <span class="stat-text">مجاني</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="main-container">
+        <!-- Test Selection Screen -->
+        <section id="testSelection" class="section active">
+            <div class="container">
+                <h2 class="section-title">اختر اختبارك</h2>
+                <p class="section-description">اختر أحد الاختبارات التالية لاكتشاف جوانب مختلفة من شخصيتك</p>
+                
+                <div class="tests-grid">
+                    <!-- Test 1 -->
+                    <div class="test-card" data-test="1">
+                        <div class="test-icon">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <h3 class="test-title">طريقة تفكيرك</h3>
+                        <p class="test-description">اكتشف أسلوب تفكيرك الرئيسي</p>
+                        <div class="test-meta">
+                            <span><i class="fas fa-question-circle"></i> 10 أسئلة</span>
+                            <span><i class="fas fa-clock"></i> 3 دقائق</span>
+                        </div>
+                        <div class="test-types">
+                            <span class="test-tag">منطقي</span>
+                            <span class="test-tag">عاطفي</span>
+                            <span class="test-tag">إبداعي</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Test 2 -->
+                    <div class="test-card" data-test="2">
+                        <div class="test-icon">
+                            <i class="fas fa-tachometer-alt"></i>
+                        </div>
+                        <h3 class="test-title">شخصيتك تحت الضغط</h3>
+                        <p class="test-description">كيف تتصرف في المواقف الصعبة؟</p>
+                        <div class="test-meta">
+                            <span><i class="fas fa-question-circle"></i> 8 أسئلة</span>
+                            <span><i class="fas fa-clock"></i> 2 دقائق</span>
+                        </div>
+                        <div class="test-types">
+                            <span class="test-tag">قائد هادئ</span>
+                            <span class="test-tag">مندفع</span>
+                            <span class="test-tag">محلل</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Test 3 -->
+                    <div class="test-card" data-test="3">
+                        <div class="test-icon">
+                            <i class="fas fa-chart-bar"></i>
+                        </div>
+                        <h3 class="test-title">نسبة الذكاءات لديك</h3>
+                        <p class="test-description">اكتشف ذكاءاتك المتعددة</p>
+                        <div class="test-meta">
+                            <span><i class="fas fa-question-circle"></i> 12 أسئلة</span>
+                            <span><i class="fas fa-clock"></i> 4 دقائق</span>
+                        </div>
+                        <div class="test-types">
+                            <span class="test-tag">لغوي</span>
+                            <span class="test-tag">منطقي</span>
+                            <span class="test-tag">اجتماعي</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Test 4 -->
+                    <div class="test-card" data-test="4">
+                        <div class="test-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3 class="test-title">طاقتك الاجتماعية</h3>
+                        <p class="test-description">ما مدى اجتماعيتك؟</p>
+                        <div class="test-meta">
+                            <span><i class="fas fa-question-circle"></i> 9 أسئلة</span>
+                            <span><i class="fas fa-clock"></i> 3 دقائق</span>
+                        </div>
+                        <div class="test-types">
+                            <span class="test-tag">انطوائي</span>
+                            <span class="test-tag">اجتماعي</span>
+                            <span class="test-tag">متوازن</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Test 5 -->
+                    <div class="test-card" data-test="5">
+                        <div class="test-icon">
+                            <i class="fas fa-balance-scale"></i>
+                        </div>
+                        <h3 class="test-title">أسلوب اتخاذ القرار</h3>
+                        <p class="test-description">كيف تتخذ قراراتك؟</p>
+                        <div class="test-meta">
+                            <span><i class="fas fa-question-circle"></i> 10 أسئلة</span>
+                            <span><i class="fas fa-clock"></i> 3 دقائق</span>
+                        </div>
+                        <div class="test-types">
+                            <span class="test-tag">سريع</span>
+                            <span class="test-tag">حذر</span>
+                            <span class="test-tag">يستشير</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Test 6 -->
+                    <div class="test-card" data-test="6">
+                        <div class="test-icon">
+                            <i class="fas fa-comments"></i>
+                        </div>
+                        <h3 class="test-title">أسلوب تواصلك</h3>
+                        <p class="test-description">كيف تتواصل مع الآخرين؟</p>
+                        <div class="test-meta">
+                            <span><i class="fas fa-question-circle"></i> 9 أسئلة</span>
+                            <span><i class="fas fa-clock"></i> 3 دقائق</span>
+                        </div>
+                        <div class="test-types">
+                            <span class="test-tag">مباشر</span>
+                            <span class="test-tag">دبلوماسي</span>
+                            <span class="test-tag">مسيطر</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Test 7 -->
+                    <div class="test-card" data-test="7">
+                        <div class="test-icon">
+                            <i class="fas fa-heartbeat"></i>
+                        </div>
+                        <h3 class="test-title">عقل أم قلب؟</h3>
+                        <p class="test-description">أيهما يتحكم في قراراتك؟</p>
+                        <div class="test-meta">
+                            <span><i class="fas fa-question-circle"></i> 8 أسئلة</span>
+                            <span><i class="fas fa-clock"></i> 2 دقائق</span>
+                        </div>
+                        <div class="test-types">
+                            <span class="test-tag">عاطفة</span>
+                            <span class="test-tag">عقل</span>
+                            <span class="test-tag">توازن</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Test 8 -->
+                    <div class="test-card" data-test="8">
+                        <div class="test-icon">
+                            <i class="fas fa-user-friends"></i>
+                        </div>
+                        <h3 class="test-title">شخصيتك في الفريق</h3>
+                        <p class="test-description">ما هو دورك الطبيعي في الفريق؟</p>
+                        <div class="test-meta">
+                            <span><i class="fas fa-question-circle"></i> 10 أسئلة</span>
+                            <span><i class="fas fa-clock"></i> 3 دقائق</span>
+                        </div>
+                        <div class="test-types">
+                            <span class="test-tag">قائد</span>
+                            <span class="test-tag">منظم</span>
+                            <span class="test-tag">مبدع</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Test 9 -->
+                    <div class="test-card" data-test="9">
+                        <div class="test-icon">
+                            <i class="fas fa-user-secret"></i>
+                        </div>
+                        <h3 class="test-title">شخصيتك الخفية</h3>
+                        <p class="test-description">اكتشف الجانب الخفي من شخصيتك</p>
+                        <div class="test-meta">
+                            <span><i class="fas fa-question-circle"></i> 10 أسئلة</span>
+                            <span><i class="fas fa-clock"></i> 3 دقائق</span>
+                        </div>
+                        <div class="test-types">
+                            <span class="test-tag">سري</span>
+                            <span class="test-tag">خفي</span>
+                            <span class="test-tag">مستتر</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Test 10 -->
+                    <div class="test-card" data-test="10">
+                        <div class="test-icon">
+                            <i class="fas fa-hourglass-half"></i>
+                        </div>
+                        <h3 class="test-title">عقلك يعيش في</h3>
+                        <p class="test-description">الماضي، الحاضر، أم المستقبل؟</p>
+                        <div class="test-meta">
+                            <span><i class="fas fa-question-circle"></i> 8 أسئلة</span>
+                            <span><i class="fas fa-clock"></i> 2 دقائق</span>
+                        </div>
+                        <div class="test-types">
+                            <span class="test-tag">الماضي</span>
+                            <span class="test-tag">الحاضر</span>
+                            <span class="test-tag">المستقبل</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="last-result-container" id="lastResultContainer">
+                    <h3><i class="fas fa-history"></i> آخر نتيجة محفوظة</h3>
+                    <div id="lastResultDisplay"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Test Screen -->
+        <section id="testScreen" class="section">
+            <div class="container">
+                <div class="test-header">
+                    <button id="backToTests" class="btn-back">
+                        <i class="fas fa-arrow-right"></i> العودة إلى الاختبارات
+                    </button>
+                    <div class="test-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="progressFill"></div>
+                        </div>
+                        <span class="progress-text" id="progressText">السؤال 1 من 10</span>
+                    </div>
+                </div>
+                
+                <div class="test-content">
+                    <div class="test-question-container">
+                        <h2 class="test-question" id="testQuestion">سؤال الاختبار يظهر هنا</h2>
+                        <div class="test-answers" id="testAnswers">
+                            <!-- Answers will be inserted here by JavaScript -->
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="test-navigation">
+                    <button id="prevQuestion" class="btn-nav disabled">
+                        <i class="fas fa-arrow-right"></i> السابق
+                    </button>
+                    <button id="nextQuestion" class="btn-nav btn-primary">
+                        التالي <i class="fas fa-arrow-left"></i>
+                    </button>
+                    <button id="submitTest" class="btn-submit">
+                        <i class="fas fa-paper-plane"></i> عرض النتيجة
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Result Screen -->
+        <section id="resultScreen" class="section">
+            <div class="container">
+                <div class="result-header">
+                    <button id="backToTestsFromResult" class="btn-back">
+                        <i class="fas fa-arrow-right"></i> العودة إلى الاختبارات
+                    </button>
+                    <button id="restartTest" class="btn-restart">
+                        <i class="fas fa-redo"></i> إعادة الاختبار
+                    </button>
+                </div>
+                
+                <div class="result-content">
+                    <div class="result-card">
+                        <div class="result-title-container">
+                            <h2 class="result-title" id="resultTitle">نتيجة الاختبار</h2>
+                            <div class="result-icon" id="resultIcon">
+                                <i class="fas fa-brain"></i>
+                            </div>
+                        </div>
+                        
+                        <div class="result-description" id="resultDescription">
+                            وصف النتيجة سيظهر هنا
+                        </div>
+                        
+                        <!-- For tests with percentages (Test 3 & 7) -->
+                        <div class="result-percentage-container" id="resultPercentageContainer">
+                            <div class="percentage-bar-container">
+                                <div class="percentage-bar">
+                                    <div class="percentage-fill" id="percentageFill"></div>
+                                </div>
+                                <div class="percentage-text" id="percentageText">70% عقل / 30% قلب</div>
+                            </div>
+                        </div>
+                        
+                        <!-- For tests with multiple scores (Test 3) -->
+                        <div class="result-chart-container" id="resultChartContainer">
+                            <canvas id="resultChart" width="400" height="300"></canvas>
+                        </div>
+                        
+                        <div class="result-details">
+                            <div class="result-detail-card">
+                                <h3><i class="fas fa-star"></i> نقاط القوة</h3>
+                                <ul id="resultStrengths">
+                                    <li>قوة 1</li>
+                                    <li>قوة 2</li>
+                                    <li>قوة 3</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="result-detail-card">
+                                <h3><i class="fas fa-exclamation-triangle"></i> نقاط الضعف</h3>
+                                <ul id="resultWeaknesses">
+                                    <li>ضعف 1</li>
+                                    <li>ضعف 2</li>
+                                    <li>ضعف 3</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="result-detail-card full-width">
+                                <h3><i class="fas fa-lightbulb"></i> نصائح عملية</h3>
+                                <ul id="resultAdvice">
+                                    <li>نصيحة 1</li>
+                                    <li>نصيحة 2</li>
+                                    <li>نصيحة 3</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="result-share">
+                            <button id="saveResult" class="btn-save">
+                                <i class="fas fa-save"></i> حفظ النتيجة
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026  منصة اختبارات الشخصية وعلم النفس. جميع الحقوق محفوظة. لمحمد كرم مطور المشروع</p>
+            <p class="footer-note">هذه الاختبارات لأغراض ترفيهية وتعليمية فقط وليست بديلاً عن الاستشارة النفسية المتخصصة.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
